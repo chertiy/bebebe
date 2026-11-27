@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no, viewport-fit=cover">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="mobile-web-app-capable" content="yes">
+    <meta name="theme-color" content="#000011">
+    <title>Cosmic Cargo — Доставка сквозь звёзды</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 3D Canvas -->
+    <canvas id="game-canvas"></canvas>
+
+    <!-- Damage flash overlay -->
+    <div id="damage-flash"></div>
+
+    <!-- HUD overlay -->
+    <div id="hud" style="display:none;"></div>
+
+    <!-- Menu overlay -->
+    <div id="menu" class="menu-overlay"></div>
+
+    <!-- Touch controls (mobile) -->
+    <div id="touch-controls" style="display:none;">
+        <div id="roll-area" class="roll-area"></div>
+        <div id="joystick-area" class="joystick">
+            <div id="joystick-knob" class="joystick-knob"></div>
+        </div>
+        <div class="touch-buttons">
+            <button id="btn-fire" class="touch-btn touch-btn-fire">🔫</button>
+            <button id="btn-boost" class="touch-btn touch-btn-boost">🚀</button>
+            <button id="btn-ability" class="touch-btn touch-btn-ability">⭐</button>
+        </div>
+    </div>
+
+    <!-- Three.js via importmap (CDN) -->
+    <script type="importmap">
+    {
+        "imports": {
+            "three": "https://cdn.jsdelivr.net/npm/three@0.164.1/build/three.module.js",
+            "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.164.1/examples/jsm/"
+        }
+    }
+    </script>
+    <script type="module" src="js/main.js"></script>
+</body>
+</html>
